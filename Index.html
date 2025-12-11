@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JOSH & JACKIE: Celestial Anomaly Watch</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <div id="live-background">
+        <div class="ufo ufo-1"></div>
+        <div class="ufo ufo-2"></div>
+    </div>
+
+    <div id="app-container">
+
+        <header>
+            <h1 class="glow-text">JOSH & JACKIE</h1>
+            <h2 class="glow-text sub-title">Oceanside/Vista Celestial Anomaly Watch</h2>
+        </header>
+
+        <main class="data-grid">
+
+            <section id="live-temp" class="data-card large-card hacked-frame">
+                <p class="label">Current Temperature</p>
+                <div class="temp-value glow-cyan">--°F</div>
+                <p class="description">Signal Status: DECRYPTING</p>
+            </section>
+
+            <section id="live-radar" class="data-card map-card hacked-frame">
+                <p class="label">Atmospheric Anomaly Tracker</p>
+                <div id="radar-map" class="radar-placeholder">LOADING HYPER-SCAN...</div>
+            </section>
+
+            <section id="moon-phase" class="data-card small-card hacked-frame">
+                <p class="label">Lunar Cycle</p>
+                <div class="moon-graphic">
+                    <div class="moon-icon">🌑</div>
+                </div>
+                <p class="moon-text glow-purple">NEW MOON</p>
+            </section>
+            
+            <section id="other-readings" class="data-card small-card hacked-frame">
+                <p class="label">Environmental Readings</p>
+                <div class="reading-group">
+                    <p>Humidity: <span id="humidity-value" class="glow-green">--%</span></p>
+                    <p>Wind Speed: <span id="wind-value" class="glow-green">-- MPH</span></p>
+                    <p>UV Index: <span id="uv-value" class="glow-green">--</span></p>
+                </div>
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
